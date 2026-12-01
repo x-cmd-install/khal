@@ -24,16 +24,6 @@ Total: **18,571** lines of code across **106** files in the top 5 languages.
 | Toml | 88 | 2 | 10 | 1 |
 | RPMSpecfile | 70 | 216 | 75 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.8 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
-
 ## Source
 
 - **Upstream**: <https://github.com/pimutils/khal>
@@ -47,22 +37,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,099 · **Forks**: 246 · **Open issues**: 915 · **Contributors**: 105
+- **Stars**: 3,100 · **Forks**: 247 · **Open issues**: 916 · **Contributors**: 105
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 437 · **Open PRs**: 45 · **Closed issues**: 690 · **Open issues**: 225 · **Commits**: 2848
+- **Releases**: 34 · **Merged PRs**: 437 · **Open PRs**: 46 · **Closed issues**: 690 · **Open issues**: 226 · **Commits**: 2848
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 6 | 9 | 1 | 2 | 12 |
-| last60d | 2026-10-01 | 0 | 10 | 15 | 2 | 2 | 19 |
-| 90d | 2026-09-01 | 0 | 12 | 17 | 2 | 3 | 20 |
-| last180d | 2026-06-03 | 0 | 16 | 20 | 4 | 4 | 33 |
-| 360d | 2025-12-05 | 0 | 25 | 23 | 10 | 9 | 58 |
-| last720d | 2024-12-10 | 0 | 41 | 30 | 27 | 34 | 127 |
+| 30d | 2026-11-01 | 0 | 6 | 10 | 0 | 3 | 12 |
+| last60d | 2026-10-02 | 0 | 10 | 16 | 2 | 3 | 19 |
+| 90d | 2026-09-02 | 0 | 12 | 17 | 2 | 4 | 20 |
+| last180d | 2026-06-04 | 0 | 16 | 21 | 4 | 5 | 33 |
+| 360d | 2025-12-06 | 0 | 25 | 24 | 10 | 9 | 58 |
+| last720d | 2024-12-11 | 0 | 41 | 31 | 27 | 35 | 127 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for khal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:00:01Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:49:46Z._
