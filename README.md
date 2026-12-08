@@ -37,22 +37,22 @@ Total: **18,571** lines of code across **106** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,103 · **Forks**: 249 · **Open issues**: 917 · **Contributors**: 105
+- **Stars**: 3,102 · **Forks**: 250 · **Open issues**: 917 · **Contributors**: 105
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 437 · **Open PRs**: 49 · **Closed issues**: 690 · **Open issues**: 227 · **Commits**: 2848
+- **Releases**: 34 · **Merged PRs**: 437 · **Open PRs**: 50 · **Closed issues**: 690 · **Open issues**: 227 · **Commits**: 2848
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 4 | 13 | 0 | 4 | 11 |
-| last60d | 2026-10-07 | 0 | 10 | 18 | 2 | 4 | 18 |
-| 90d | 2026-09-07 | 0 | 11 | 19 | 2 | 4 | 20 |
-| last180d | 2026-06-09 | 0 | 16 | 23 | 4 | 6 | 33 |
-| 360d | 2025-12-11 | 0 | 25 | 27 | 10 | 10 | 50 |
-| last720d | 2024-12-16 | 0 | 41 | 32 | 27 | 36 | 127 |
+| 30d | 2026-11-08 | 0 | 4 | 14 | 0 | 4 | 11 |
+| last60d | 2026-10-09 | 0 | 9 | 17 | 2 | 4 | 18 |
+| 90d | 2026-09-09 | 0 | 11 | 20 | 2 | 4 | 20 |
+| last180d | 2026-06-11 | 0 | 16 | 24 | 4 | 6 | 33 |
+| 360d | 2025-12-13 | 0 | 25 | 28 | 10 | 9 | 50 |
+| last720d | 2024-12-18 | 0 | 41 | 33 | 27 | 36 | 127 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for khal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:10:24Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:28:28Z._
