@@ -24,16 +24,6 @@ x install khal
 | Toml | 88 | 2 | 10 | 1 |
 | RPMSpecfile | 70 | 216 | 75 | 1 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5.4 / 10**
-
-评分最低的几项:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/pimutils/khal>
@@ -47,22 +37,22 @@ x install khal
 
 ## 流行度
 
-- **Star**: 3,108 · **Fork**: 256 · **开放 issue**: 919 · **贡献者**: 105
+- **Star**: 3,109 · **Fork**: 256 · **开放 issue**: 919 · **贡献者**: 105
 
 ## 累计统计
 
-- **发布数**: 34 · **已合并 PR**: 437 · **开放 PR**: 56 · **已关闭 issue**: 691 · **开放 issue**: 228 · **提交数**: 2848
+- **发布数**: 34 · **已合并 PR**: 437 · **开放 PR**: 57 · **已关闭 issue**: 691 · **开放 issue**: 228 · **提交数**: 2848
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 2 | 21 | 1 | 5 | 10 |
-| last60d | 2026-10-20 | 0 | 6 | 21 | 2 | 5 | 15 |
-| 90d | 2026-09-20 | 0 | 10 | 26 | 3 | 5 | 19 |
-| last180d | 2026-06-22 | 0 | 16 | 29 | 5 | 7 | 32 |
-| 360d | 2025-12-24 | 0 | 24 | 34 | 11 | 10 | 50 |
-| last720d | 2024-12-29 | 0 | 41 | 39 | 27 | 34 | 127 |
+| 30d | 2026-11-20 | 0 | 2 | 22 | 1 | 5 | 10 |
+| last60d | 2026-10-21 | 0 | 6 | 22 | 2 | 5 | 15 |
+| 90d | 2026-09-21 | 0 | 10 | 27 | 3 | 5 | 19 |
+| last180d | 2026-06-23 | 0 | 16 | 30 | 5 | 7 | 32 |
+| 360d | 2025-12-25 | 0 | 24 | 35 | 11 | 10 | 50 |
+| last720d | 2024-12-30 | 0 | 41 | 40 | 27 | 34 | 127 |
 
 ## 改进这些数据
 
@@ -73,4 +63,4 @@ khal 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T06:08:17Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:53:31Z._
