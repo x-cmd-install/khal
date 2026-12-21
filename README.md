@@ -24,6 +24,16 @@ Total: **18,571** lines of code across **106** files in the top 5 languages.
 | Toml | 88 | 2 | 10 | 1 |
 | RPMSpecfile | 70 | 216 | 75 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.4 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/pimutils/khal>
@@ -47,12 +57,12 @@ Total: **18,571** lines of code across **106** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 2 | 22 | 1 | 5 | 10 |
-| last60d | 2026-10-21 | 0 | 6 | 22 | 2 | 5 | 15 |
-| 90d | 2026-09-21 | 0 | 10 | 27 | 3 | 5 | 19 |
-| last180d | 2026-06-23 | 0 | 16 | 30 | 5 | 7 | 32 |
-| 360d | 2025-12-25 | 0 | 24 | 35 | 11 | 10 | 50 |
-| last720d | 2024-12-30 | 0 | 41 | 40 | 27 | 34 | 127 |
+| 30d | 2026-11-21 | 0 | 2 | 22 | 1 | 5 | 6 |
+| last60d | 2026-10-22 | 0 | 6 | 22 | 2 | 5 | 15 |
+| 90d | 2026-09-22 | 0 | 10 | 27 | 3 | 5 | 19 |
+| last180d | 2026-06-24 | 0 | 16 | 30 | 5 | 7 | 32 |
+| 360d | 2025-12-26 | 0 | 24 | 35 | 11 | 10 | 50 |
+| last720d | 2024-12-31 | 0 | 41 | 40 | 27 | 34 | 127 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for khal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:53:30Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:32:20Z._
