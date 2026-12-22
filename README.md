@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,109 · **Forks**: 256 · **Open issues**: 919 · **Contributors**: 105
+- **Stars**: 3,108 · **Forks**: 258 · **Open issues**: 919 · **Contributors**: 105
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 437 · **Open PRs**: 57 · **Closed issues**: 691 · **Open issues**: 228 · **Commits**: 2848
+- **Releases**: 34 · **Merged PRs**: 437 · **Open PRs**: 59 · **Closed issues**: 691 · **Open issues**: 228 · **Commits**: 2848
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 2 | 22 | 1 | 5 | 6 |
-| last60d | 2026-10-22 | 0 | 6 | 22 | 2 | 5 | 15 |
-| 90d | 2026-09-22 | 0 | 10 | 27 | 3 | 5 | 19 |
-| last180d | 2026-06-24 | 0 | 16 | 30 | 5 | 7 | 32 |
-| 360d | 2025-12-26 | 0 | 24 | 35 | 11 | 10 | 50 |
-| last720d | 2024-12-31 | 0 | 41 | 40 | 27 | 34 | 127 |
+| 30d | 2026-11-22 | 0 | 2 | 24 | 1 | 5 | 6 |
+| last60d | 2026-10-23 | 0 | 6 | 24 | 2 | 5 | 15 |
+| 90d | 2026-09-23 | 0 | 10 | 29 | 3 | 5 | 19 |
+| last180d | 2026-06-25 | 0 | 16 | 32 | 5 | 7 | 32 |
+| 360d | 2025-12-27 | 0 | 24 | 37 | 11 | 10 | 50 |
+| last720d | 2025-01-01 | 0 | 41 | 42 | 27 | 34 | 127 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for khal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:32:20Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:35:30Z._
